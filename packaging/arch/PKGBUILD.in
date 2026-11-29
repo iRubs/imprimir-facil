@@ -1,0 +1,17 @@
+# Distribución local: colocar el tarball entregado junto a este PKGBUILD.
+pkgname=imprimirfacil
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Impresión sencilla con GTK3, PDF y colas CUPS para Epson L3250'
+arch=('any')
+license=('MIT')
+depends=('python>=3.10' 'python-gobject' 'gtk3' 'python-pycups' 'python-pypdf>=3.17' 'python-pillow' 'python-reportlab' 'cups' 'cups-filters' 'ghostscript' 'poppler' 'polkit' 'ttf-dejavu')
+makedepends=('python')
+optdepends=('bubblewrap: conversión Office sin red' 'libreoffice-fresh: documentos Office' 'sane: escaneo' 'avahi: descubrimiento de red' 'ipp-usb: IPP sobre USB compatible' 'libnotify: notificaciones' 'libayatana-appindicator: bandeja XFCE' 'epson-inkjet-printer-escpr: controlador L3250 (AUR)')
+source=("imprimirfacil-${pkgver}.tar.gz")
+sha256sums=('SOURCE_SHA256')
+
+package() {
+    cd "$srcdir/imprimirfacil-$pkgver"
+    python scripts/stage.py "$pkgdir"
+}

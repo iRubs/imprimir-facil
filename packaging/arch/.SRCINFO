@@ -1,0 +1,32 @@
+pkgbase = imprimirfacil
+	pkgdesc = Impresión sencilla con GTK3, PDF y colas CUPS para Epson L3250
+	pkgver = 0.1.0
+	pkgrel = 1
+	arch = any
+	license = MIT
+	makedepends = python
+	depends = python>=3.10
+	depends = python-gobject
+	depends = gtk3
+	depends = python-pycups
+	depends = python-pypdf>=3.17
+	depends = python-pillow
+	depends = python-reportlab
+	depends = cups
+	depends = cups-filters
+	depends = ghostscript
+	depends = poppler
+	depends = polkit
+	depends = ttf-dejavu
+	optdepends = bubblewrap: conversión Office sin red
+	optdepends = libreoffice-fresh: documentos Office
+	optdepends = sane: escaneo
+	optdepends = avahi: descubrimiento de red
+	optdepends = ipp-usb: IPP sobre USB compatible
+	optdepends = libnotify: notificaciones
+	optdepends = libayatana-appindicator: bandeja XFCE
+	optdepends = epson-inkjet-printer-escpr: controlador L3250 (AUR)
+	source = imprimirfacil-0.1.0.tar.gz
+	sha256sums = 645fe44252bee9b35a376875c17fbe8b8792e0c11f2dcc7c7edd3bf4bac31d57
+
+pkgname = imprimirfacil
