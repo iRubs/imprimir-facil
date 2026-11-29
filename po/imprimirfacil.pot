@@ -1,0 +1,582 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "1 · Preparar el equipo"
+msgstr ""
+
+msgid "1 · _Elegir archivo o arrástralo aquí"
+msgstr ""
+
+msgid "1. Elige tu archivo o arrástralo a la ventana.\n2. Elige Blanco y Negro o Color.\n3. Presiona IMPRIMIR.\n\nSi no aparece tu impresora, pulsa Configurar.\nLas opciones adicionales están en Modo avanzado.\nAtajos: Alt + E (archivo), Alt + B (B/N), Alt + I (imprimir).\n\nEl historial conserva hasta 20 documentos para reimprimir. Puedes borrarlos en Perfiles e historial."
+msgstr ""
+
+msgid "2 · Elige cómo imprimir"
+msgstr ""
+
+msgid "2 · Encontrar tu Epson L3250"
+msgstr ""
+
+msgid "3 · Probar y comprobar"
+msgstr ""
+
+msgid "3 · _IMPRIMIR"
+msgstr ""
+
+msgid "Abrir"
+msgstr ""
+
+msgid "Abrir Epson Printer Utility"
+msgstr ""
+
+msgid "Acción administrativa no válida."
+msgstr ""
+
+msgid "Acción de trabajo desconocida."
+msgstr ""
+
+msgid "Acción desconocida."
+msgstr ""
+
+msgid "Activa dúplex manual para imprimir un cuadernillo."
+msgstr ""
+
+msgid "Activar CUPS y detección de red"
+msgstr ""
+
+msgid "Actualizar trabajos"
+msgstr ""
+
+msgid "Agregar número de página"
+msgstr ""
+
+msgid "Añadir acciones a Thunar"
+msgstr ""
+
+msgid "Añadir dispositivo nuevo"
+msgstr ""
+
+msgid "Borrar historial y documentos guardados…"
+msgstr ""
+
+msgid "Brillo y contraste deben estar entre 0.1 y 3."
+msgstr ""
+
+msgid "Brillo y contraste se aplican a imágenes. Abre una imagen o restáuralos a 1."
+msgstr ""
+
+msgid "Buscando impresora…"
+msgstr ""
+
+msgid "CUPS no conservó una opción de la cola. Revisa el controlador y pulsa Reparar."
+msgstr ""
+
+msgid "Cancelar"
+msgstr ""
+
+msgid "Cola"
+msgstr ""
+
+msgid "Configura la impresora antes de reimprimir."
+msgstr ""
+
+msgid "Configura la impresora con imprimirfacil o indica --cola NOMBRE."
+msgstr ""
+
+msgid "Configura la impresora primero."
+msgstr ""
+
+msgid "Configura y selecciona una impresora primero."
+msgstr ""
+
+msgid "Confirma que recogiste y colocaste las hojas para imprimir el reverso."
+msgstr ""
+
+msgid "Conservar el orden de cada copia"
+msgstr ""
+
+msgid "Convierte el documento a escala de grises y selecciona B/N en el controlador."
+msgstr ""
+
+msgid "Copia rápida: escanear y abrir para imprimir"
+msgstr ""
+
+msgid "Crear colas / Reparar"
+msgstr ""
+
+msgid "Crear informe de diagnóstico"
+msgstr ""
+
+msgid "Detecta y elige un dispositivo y su controlador."
+msgstr ""
+
+msgid "Detecta y selecciona primero la impresora instalada."
+msgstr ""
+
+msgid "Detecta y selecciona un escáner primero."
+msgstr ""
+
+msgid "Detectar USB y red"
+msgstr ""
+
+msgid "Detectar escáneres"
+msgstr ""
+
+msgid "Dibujar borde alrededor de cada página"
+msgstr ""
+
+msgid "Doble cara · segunda pasada"
+msgstr ""
+
+msgid "El PDF tiene contraseña. Guarda una copia sin contraseña para imprimirla."
+msgstr ""
+
+msgid "El controlador elegido no anuncia la L3250."
+msgstr ""
+
+msgid "El controlador no anuncia esa calidad. Elige Normal."
+msgstr ""
+
+msgid "El controlador no anuncia ese tipo de papel."
+msgstr ""
+
+msgid "El dispositivo no se identifica como Epson L3250."
+msgstr ""
+
+msgid "El documento no tiene páginas."
+msgstr ""
+
+msgid "El documento o la selección de páginas no es válido."
+msgstr ""
+
+msgid "El escáner no anuncia ese modo. Usa la aplicación de escaneo de Epson."
+msgstr ""
+
+msgid "El giro depende de cómo recoge el papel tu impresora. Calibra primero con cuatro páginas marcadas. Borde corto gira el contenido de los reversos 180°. La app no conoce la posición física de tus hojas."
+msgstr ""
+
+msgid "El informe reúne versiones, estado de CUPS, modelos y log de la app. No incluye documentos ni historial; oculta las URI de los dispositivos. Puedes revisarlo antes de compartirlo."
+msgstr ""
+
+msgid "El margen no deja espacio para imprimir. Reduce los márgenes."
+msgstr ""
+
+msgid "El nombre de la cola no es válido para este asistente."
+msgstr ""
+
+msgid "El perfil tiene opciones desconocidas."
+msgstr ""
+
+msgid "El trabajo se detuvo"
+msgstr ""
+
+msgid "El trabajo ya terminó. Elige uno pendiente."
+msgstr ""
+
+msgid "Elige al menos un archivo PDF."
+msgstr ""
+
+msgid "Elige entre 1 y 999 copias."
+msgstr ""
+
+msgid "Elige la cola física original, no una cola virtual."
+msgstr ""
+
+msgid "Elige otro nombre para conservar el archivo original."
+msgstr ""
+
+msgid "Elige primero un archivo PDF."
+msgstr ""
+
+msgid "Elige primero un archivo."
+msgstr ""
+
+msgid "Elige rotación de 90, 180 o 270 grados."
+msgstr ""
+
+msgid "Elige un archivo para comenzar."
+msgstr ""
+
+msgid "Elige un archivo para imprimir."
+msgstr ""
+
+msgid "Elige un archivo y configura una impresora antes de imprimir."
+msgstr ""
+
+msgid "Elige un perfil guardado."
+msgstr ""
+
+msgid "Eliminar colas creadas por la app…"
+msgstr ""
+
+msgid "En dúplex manual imprime una copia por vez para conservar el orden."
+msgstr ""
+
+msgid "En simulación elige Simulada-L3250."
+msgstr ""
+
+msgid "Enciende la impresora. Si usas Wi-Fi, conecta ambos equipos a la misma red."
+msgstr ""
+
+msgid "Esa página no existe."
+msgstr ""
+
+msgid "Escanear en color"
+msgstr ""
+
+msgid "Escanear y guardar"
+msgstr ""
+
+msgid "Escribe el nuevo orden, por ejemplo 3,1,2."
+msgstr ""
+
+msgid "Escribe páginas como 1-3,5,8-10."
+msgstr ""
+
+msgid "Escribe un nombre de perfil de hasta 80 letras."
+msgstr ""
+
+msgid "Ese dispositivo no anuncia IPP. Instala ESC/P-R y vuelve a detectar."
+msgstr ""
+
+msgid "Ese dispositivo ya no está detectado. Pulsa Detectar otra vez."
+msgstr ""
+
+msgid "Ese trabajo ya no está disponible."
+msgstr ""
+
+msgid "Espera a que termine la operación actual."
+msgstr ""
+
+msgid "Espera a que termine la operación antes de cerrar."
+msgstr ""
+
+msgid "Espera a que termine la primera pasada antes de girar el papel."
+msgstr ""
+
+msgid "Esta distribución necesita instalación manual. Consulta el README."
+msgstr ""
+
+msgid "Estado en la ventana principal"
+msgstr ""
+
+msgid "Estas herramientas guardan una copia nueva. Usa PDF para unir, rotar o reordenar."
+msgstr ""
+
+msgid "Este perfil necesita dúplex manual. Ábrelo con --gui."
+msgstr ""
+
+msgid "Falta agregar la última cara en blanco para el dúplex."
+msgstr ""
+
+msgid "Falta polkit (pkexec). Instálalo con el administrador de paquetes."
+msgstr ""
+
+msgid "Falta python-cups. Abre Configurar para ver las dependencias."
+msgstr ""
+
+msgid "Formato no compatible. Guarda el archivo como PDF o imagen."
+msgstr ""
+
+msgid "Guarda el archivo de texto con codificación UTF-8."
+msgstr ""
+
+msgid "Guardar"
+msgstr ""
+
+msgid "Guardar ajustes actuales"
+msgstr ""
+
+msgid "Hay trabajos pendientes. Termínalos antes de eliminar las colas."
+msgstr ""
+
+msgid "Hay una configuración dañada. Conserva una copia y restáurala desde el README."
+msgstr ""
+
+msgid "Hay una opción de impresión no válida. Revisa el perfil."
+msgstr ""
+
+msgid "Herramientas PDF"
+msgstr ""
+
+msgid "Impresión terminada"
+msgstr ""
+
+msgid "Impresora y escáner"
+msgstr ""
+
+msgid "Imprime en tres pasos"
+msgstr ""
+
+msgid "Imprimir"
+msgstr ""
+
+msgid "Imprimir Fácil"
+msgstr ""
+
+msgid "Imprimir desde el final"
+msgstr ""
+
+msgid "Imprimir en dos pasadas guiadas"
+msgstr ""
+
+msgid "Imprimir página de prueba en B/N"
+msgstr ""
+
+msgid "Imprimir reversos"
+msgstr ""
+
+msgid "Informe guardado."
+msgstr ""
+
+msgid "Instala ESC/P-R desde AUR como usuario normal; consulta el README."
+msgstr ""
+
+msgid "Instala el paquete del sistema primero. El código fuente no eleva permisos."
+msgstr ""
+
+msgid "Invertir reversos (calibrar primero con 4 páginas)"
+msgstr ""
+
+msgid "La cola no acepta trabajos. Reanúdala en la configuración de impresoras."
+msgstr ""
+
+msgid "La configuración de Thunar no es válida; no se ha modificado."
+msgstr ""
+
+msgid "La configuración no es válida. Consulta el README."
+msgstr ""
+
+msgid "La impresora elegida ya no existe. Selecciónala de nuevo."
+msgstr ""
+
+msgid "La operación administrativa no terminó a tiempo. Comprueba el gestor de paquetes."
+msgstr ""
+
+msgid "La operación tardó demasiado. Comprueba la conexión o prueba un archivo menor."
+msgstr ""
+
+msgid "La primera pasada fue cancelada o falló. Empieza de nuevo."
+msgstr ""
+
+msgid "La página salió bien · terminar"
+msgstr ""
+
+msgid "La referencia del historial no es válida."
+msgstr ""
+
+msgid "La selección contiene una página que no existe."
+msgstr ""
+
+msgid "La selección no contiene páginas."
+msgstr ""
+
+msgid "Las colas permiten elegir B/N o color desde el navegador. Sus ajustes son valores predeterminados: revisa también la selección de color en el navegador."
+msgstr ""
+
+msgid "LibreOffice no pudo convertir el documento. Guárdalo como PDF."
+msgstr ""
+
+msgid "Listo."
+msgstr ""
+
+msgid "Los reversos ya fueron enviados. Revisa la cola de impresión."
+msgstr ""
+
+msgid "Mantenimiento: la app no envía comandos de limpieza no verificados. Epson Printer Utility ofrece prueba de inyectores y limpieza cuando es compatible. La alineación se realiza con el manual o la utilidad de Epson."
+msgstr ""
+
+msgid "Mostrar como botón favorito"
+msgstr ""
+
+msgid "No anunciado"
+msgstr ""
+
+msgid "No encuentro el escáner. Enciéndelo y vuelve a detectar."
+msgstr ""
+
+msgid "No encuentro ese archivo. Vuelve a elegirlo."
+msgstr ""
+
+msgid "No encuentro ese perfil. Guárdalo primero desde la aplicación."
+msgstr ""
+
+msgid "No hay conexión con CUPS. Abre Configurar y reintenta."
+msgstr ""
+
+msgid "No hay trabajos."
+msgstr ""
+
+msgid "No puedo abrir esta imagen. Prueba guardarla como PNG o JPG."
+msgstr ""
+
+msgid "No puedo abrir este PDF. Puede estar dañado; vuelve a guardarlo."
+msgstr ""
+
+msgid "No puedo conectar con el servicio de impresión. Abre Configurar y activa CUPS."
+msgstr ""
+
+msgid "No puedo leer ese archivo. Revisa sus permisos."
+msgstr ""
+
+msgid "No se anuncia esa combinación de calidad y papel. Prueba Normal."
+msgstr ""
+
+msgid "No se autorizó o no se completó el cambio. Puedes reintentar."
+msgstr ""
+
+msgid "No se detectaron escáneres. Consulta la ayuda de Epson Scan 2."
+msgstr ""
+
+msgid "No se pudo enviar el trabajo. Comprueba CUPS y la impresora; luego reintenta."
+msgstr ""
+
+msgid "No se pudo recuperar el controlador original. Reinstala la cola física."
+msgstr ""
+
+msgid "No se pudo terminar"
+msgstr ""
+
+msgid "Opciones avanzadas"
+msgstr ""
+
+msgid "Ordenar para doblar (requiere doble cara manual)"
+msgstr ""
+
+msgid "PDF · Imágenes · Word · Excel · PowerPoint · Texto"
+msgstr ""
+
+msgid "Para convertir Office sin acceso a Internet falta bubblewrap. Instálalo desde Configurar o exporta el documento como PDF."
+msgstr ""
+
+msgid "Para imprimir sin bordes establece márgenes de 0 mm."
+msgstr ""
+
+msgid "Para repetir dúplex manual, abre el archivo y usa el asistente de dos pasadas."
+msgstr ""
+
+msgid "Perfil aplicado. Revisa los ajustes antes de imprimir."
+msgstr ""
+
+msgid "Perfil guardado."
+msgstr ""
+
+msgid "Perfiles e historial"
+msgstr ""
+
+msgid "Procesando…"
+msgstr ""
+
+msgid "Puedes esperar aquí. El botón comprobará que terminó la primera pasada."
+msgstr ""
+
+msgid "Página {page} de {count}"
+msgstr ""
+
+msgid "Quitar acciones de Thunar"
+msgstr ""
+
+msgid "Recogí todas las hojas y las coloqué para imprimir el reverso"
+msgstr ""
+
+msgid "Reimprimir"
+msgstr ""
+
+msgid "Resultado con los ajustes actuales. Si los cambias, actualiza esta vista."
+msgstr ""
+
+msgid "SIMULACIÓN · no imprime en papel"
+msgstr ""
+
+msgid "Se abrió el primer archivo. Para unir varios, usa Herramientas PDF."
+msgstr ""
+
+msgid "Se conservan hasta 20 PDF preparados en tu equipo para reimprimir. El total es una estimación de caras enviadas, no de consumo de tinta ni de trabajos físicamente completados."
+msgstr ""
+
+msgid "Selecciona tu impresora."
+msgstr ""
+
+msgid "Selecciona una cola de la Epson L3250, no otra impresora."
+msgstr ""
+
+msgid "Selecciona una impresora física USB o de red compatible."
+msgstr ""
+
+msgid "Si SANE no detecta la L3250, instala Epson Scan 2 desde Epson y úsalo para guardar un PDF; luego ábrelo aquí."
+msgstr ""
+
+msgid "Sin documento"
+msgstr ""
+
+msgid "Solo negro (requiere opción explícita del controlador)"
+msgstr ""
+
+msgid "Solo negro requiere elegir Blanco y Negro en la pantalla principal."
+msgstr ""
+
+msgid "Solo se muestran tus trabajos. Prioridad coloca un trabajo pendiente antes de otros, si CUPS lo permite; no interrumpe una página que ya se imprime."
+msgstr ""
+
+msgid "Solo si el controlador anuncia ese tamaño; margen 0"
+msgstr ""
+
+msgid "Termina o abandona el asistente de doble cara antes de enviar otro documento."
+msgstr ""
+
+msgid "Tinta: esperando información del controlador."
+msgstr ""
+
+msgid "Trabajo {job} enviado. Puedes seguir su estado en la cola."
+msgstr ""
+
+msgid "Una cola cambió fuera de la aplicación. No se eliminará."
+msgstr ""
+
+msgid "Usa el asistente de Imprimir Fácil para solicitar autorización."
+msgstr ""
+
+msgid "Usa escala entre 10 y 400 % y márgenes entre 0 y 40 mm."
+msgstr ""
+
+msgid "Usar perfil"
+msgstr ""
+
+msgid "Ver _resultado con ajustes"
+msgstr ""
+
+msgid "Vista del original. Pulsa Ver resultado para revisar los ajustes."
+msgstr ""
+
+msgid "Ya existe Epson-L3250-IF-Base. Selecciónala; no se sobrescribirá."
+msgstr ""
+
+msgid "Ya existe una cola ajena con ese nombre. No se ha modificado."
+msgstr ""
+
+msgid "Ya no está la copia del historial. Abre el documento original."
+msgstr ""
+
+msgid "_Blanco y Negro"
+msgstr ""
+
+msgid "_Color"
+msgstr ""
+
+msgid "_Configurar"
+msgstr ""
+
+msgid "_Modo avanzado: mostrar más herramientas"
+msgstr ""
+
+msgid "_Siguiente →"
+msgstr ""
+
+msgid "¿Necesitas _ayuda?"
+msgstr ""
+
+msgid "← _Anterior"
+msgstr ""
+
+msgid "① Imprime las caras delanteras.\n② Espera a que CUPS termine el trabajo y a que salgan TODAS las hojas.\n③ Recoge el bloque sin cambiar el orden y reintrodúcelo con la cara vacía hacia la posición de impresión."
+msgstr ""
