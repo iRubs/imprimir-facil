@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imprimirfacil"
+version = "0.1.0"
+description = "Impresión sencilla y accesible para XFCE con CUPS"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["pypdf>=3.17", "Pillow>=9", "reportlab>=3.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.8", "black>=24", "build"]
+
+[project.scripts]
+imprimirfacil = "imprimirfacil.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"] # Black controla formato; mensajes traducidos no se parten artificialmente.
+
+[tool.ruff.lint.per-file-ignores]
+"src/imprimirfacil/ui/*.py" = ["E402"]
+
+[tool.black]
+target-version = ["py310"]

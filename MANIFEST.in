@@ -1,0 +1,11 @@
+include README.md LICENSE CHANGELOG.md install.sh uninstall.sh
+recursive-include src *.py
+recursive-include tests *.py
+recursive-include scripts *.py
+recursive-include docs *.md *.png
+recursive-include data *.desktop *.svg *.policy *.mo
+recursive-include po *.json *.pot
+recursive-include packaging control PKGBUILD PKGBUILD.in .SRCINFO
+prune dist
+prune build
+global-exclude *.pyc
