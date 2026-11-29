@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Imprimir Fácil</vendor>
+  <action id="org.imprimirfacil.admin">
+    <description>Configurar las herramientas y colas de Imprimir Fácil</description>
+    <description xml:lang="en">Configure Easy Print tools and queues</description>
+    <message>Se necesita autorización para configurar la impresión</message>
+    <message xml:lang="en">Authorization is required to configure printing</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/imprimirfacil/admin-helper</annotate>
+  </action>
+</policyconfig>
