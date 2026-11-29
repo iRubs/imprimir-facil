@@ -1,0 +1,12 @@
+Package: imprimirfacil
+Version: 0.1.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Imprimir Fácil contributors <maintainers@imprimirfacil.invalid>
+Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-3.0, python3-cups, python3-pypdf (>= 3.17), python3-pil, python3-reportlab, cups, cups-client, cups-filters, ghostscript, poppler-utils, polkitd | policykit-1, pkexec, fonts-dejavu-core
+Recommends: avahi-daemon, avahi-utils, ipp-usb, gir1.2-notify-0.7, gir1.2-ayatanaappindicator3-0.1
+Suggests: bubblewrap, libreoffice-writer, libreoffice-calc, libreoffice-impress, sane-utils, printer-driver-escpr
+Description: Impresión sencilla con GTK3 y colas CUPS para Epson L3250
+ Modo simple en español, herramientas PDF, perfiles, doble cara manual,
+ colas virtuales verificadas y configuración con elevación limitada.
