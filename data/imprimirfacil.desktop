@@ -1,0 +1,22 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Imprimir Fácil
+Name[en]=Easy Print
+Comment=Imprime documentos en blanco y negro o color
+Comment[en]=Print documents in grayscale or color
+Exec=imprimirfacil --gui %f
+Icon=imprimirfacil
+Terminal=false
+Categories=Office;Utility;
+StartupNotify=true
+MimeType=application/pdf;image/png;image/jpeg;image/tiff;image/bmp;image/webp;text/plain;application/msword;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.oasis.opendocument.text;application/vnd.ms-excel;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.oasis.opendocument.spreadsheet;application/vnd.ms-powerpoint;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/vnd.oasis.opendocument.presentation;
+Actions=BN;Color;
+
+[Desktop Action BN]
+Name=Imprimir en Blanco y Negro
+Exec=imprimirfacil --bn %f
+
+[Desktop Action Color]
+Name=Imprimir en Color
+Exec=imprimirfacil --color %f
